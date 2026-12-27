@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.symbiontek/ai-lab",
+  "name": "io.github.SymBionTek/ai-lab",
   "title": "SymBionTek AI Lab",
   "description": "Explore AI experiments and compare profit-sharing scenarios by country and sector.",
   "version": "1.1.0",
